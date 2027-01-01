@@ -49,7 +49,7 @@ services:
           memory: 3072M
 
   imaginary:
-    image: docker.io/nextcloud/aio-imaginary:20261029_171813
+    image: docker.io/nextcloud/aio-imaginary:20261218_164617
     restart: unless-stopped
     network_mode: pasta
     ports:
